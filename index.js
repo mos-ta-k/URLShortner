@@ -10,10 +10,6 @@ const PORT = 3000;
 
 app.use("/url", urlRoutes);
 
-connectDB().catch(() => {
-  console.warn("Starting server without a MongoDB connection");
-});
-
 app.listen(PORT, () => {
   console.log(`Server is running on port ${PORT}`);
 });
